@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#0B1849" />
+    <title>Dashboard Admin — DPM KM UNNES</title>
+    <script src="page-transition.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="admin.css" />
+    <script src="vendor/gsap/gsap.min.js" defer></script>
+    <script src="vendor/gsap/ScrollTrigger.min.js" defer></script>
+    <script src="admin.js" defer></script>
+    <script src="gsap-secondary-effects.js" defer></script>
+    <script src="magnetic.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Lewati ke konten</a>
+    <header class="admin-header">
+      <a class="admin-brand" href="index.html">
+        <img src="images/unnes-logo.png" alt="" />
+        <span><strong>DPM KM UNNES</strong><small>Panel pengelolaan</small></span>
+      </a>
+      <div class="admin-header-actions">
+        <a class="site-link" href="index.html">Lihat situs</a>
+        <button class="button button-outline" id="logout-button" type="button" hidden>Keluar</button>
+      </div>
+    </header>
+
+    <main id="main-content" class="admin-main">
+      <section class="login-panel panel" id="login-panel" aria-labelledby="login-title">
+        <p class="eyebrow">Area terbatas</p>
+        <h1 id="login-title">Masuk ke dashboard.</h1>
+        <p class="intro-copy">Gunakan akun admin yang sudah dibuat untuk database.</p>
+        <form id="login-form">
+          <label for="login-username">Nama pengguna</label>
+          <input id="login-username" name="username" autocomplete="username" maxlength="100" required />
+          <label for="login-password">Kata sandi</label>
+          <input id="login-password" name="password" type="password" autocomplete="current-password" required />
+          <p class="form-status" id="login-status" role="status" aria-live="polite"></p>
+          <button class="button button-primary" type="submit">Masuk</button>
+        </form>
+      </section>
+
+      <section class="dashboard" id="dashboard" hidden>
+        <div class="dashboard-heading">
+          <div>
+            <p class="eyebrow">Ruang kerja admin</p>
+            <h1>Kelola informasi situs.</h1>
+            <p class="intro-copy">Perubahan konten akan langsung tampil pada situs publik.</p>
+          </div>
+          <span class="session-label"><i aria-hidden="true"></i> Sesi terlindungi</span>
+        </div>
+        <p class="form-status dashboard-status" id="dashboard-status" role="status" aria-live="polite"></p>
+
+        <nav class="admin-tabs" aria-label="Bagian dashboard">
+          <button class="admin-tab is-active" type="button" data-panel="news-panel" aria-current="page">Berita</button>
+          <button class="admin-tab" type="button" data-panel="content-panel">Konten halaman</button>
+        </nav>
+
+        <section class="dashboard-panel" id="news-panel" aria-labelledby="news-heading">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Publikasi</p>
+              <h2 id="news-heading">Kelola berita</h2>
+            </div>
+            <span class="item-count" id="news-count">Memuat berita…</span>
+          </div>
+          <div class="news-layout">
+            <form class="editor-form panel" id="news-form">
+              <div class="editor-form-heading">
+                <h3 id="news-form-heading">Tambah berita</h3>
+                <button class="text-button" id="news-cancel-edit" type="button" hidden>Batal</button>
+              </div>
+              <input id="news-id" type="hidden" />
+              <label for="news-label">Label</label>
+              <input id="news-label" name="label" maxlength="100" placeholder="Berita DPM KM UNNES" required />
+              <label for="news-title">Judul</label>
+              <input id="news-title" name="title" maxlength="200" required />
+              <label for="news-description">Ringkasan</label>
+              <textarea id="news-description" name="description" rows="4" maxlength="1000" required></textarea>
+              <label for="news-content">Isi berita (opsional)</label>
+              <textarea id="news-content" name="content" rows="8" maxlength="10000" placeholder="Tuliskan isi berita lengkap. Jika dikosongkan, ringkasan akan ditampilkan."></textarea>
+              <div class="form-row">
+                <div><label for="news-date">Tanggal</label><input id="news-date" name="date" type="date" required /></div>
+                <div><label for="news-image-alt">Teks alternatif gambar</label><input id="news-image-alt" name="alt" maxlength="300" /></div>
+              </div>
+              <label for="news-image">URL gambar (opsional)</label>
+              <input id="news-image" name="image" type="url" maxlength="2048" placeholder="https://…" />
+              <p class="field-help">Gunakan gambar HTTPS yang dapat diakses publik.</p>
+              <p class="form-status" id="news-form-status" role="status" aria-live="polite"></p>
+              <button class="button button-primary" type="submit">Simpan berita</button>
+            </form>
+
+            <div class="news-list-panel">
+              <div class="news-list-heading"><h3>Berita terbit</h3><span>Terbaru</span></div>
+              <div class="news-list" id="news-list" aria-live="polite">
+                <p class="empty-state">Memuat berita dari basis data…</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="dashboard-panel" id="content-panel" aria-labelledby="content-heading" hidden>
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Konten terstruktur</p>
+              <h2 id="content-heading">Kelola konten halaman</h2>
+            </div>
+          </div>
+          <div class="content-editor panel">
+            <label for="content-section">Pilih bagian</label>
+            <select id="content-section">
+              <option value="homepage">Beranda</option>
+              <option value="legislation">Undang-undang</option>
+              <option value="archives">Pengarsipan</option>
+              <option value="activities">Kegiatan</option>
+              <option value="organization">Struktur organisasi</option>
+            </select>
+            <p class="field-help" id="content-editor-help">
+              Beranda, Undang-undang, Pengarsipan, Kegiatan, dan Struktur memakai formulir sesuai tampilan situs. Bagian lain dapat dikelola sebagai JSON.
+            </p>
+            <div id="structured-editor" class="structured-editor" hidden></div>
+            <div id="json-fallback-editor" hidden>
+              <label for="content-json">Data konten (JSON)</label>
+              <textarea id="content-json" class="json-editor" spellcheck="false" rows="24" aria-describedby="content-format-help"></textarea>
+              <p class="field-help" id="content-format-help">Simpan hanya data yang sudah diverifikasi dan boleh dipublikasikan.</p>
+            </div>
+            <p class="form-status" id="content-status" role="status" aria-live="polite"></p>
+            <div class="editor-actions">
+              <button class="button button-primary" id="save-content" type="button">Simpan konten</button>
+              <button class="button button-outline" id="reload-content" type="button">Muat ulang</button>
+            </div>
+          </div>
+        </section>
+
+        <p class="dashboard-notice">Dashboard ini tidak menampilkan atau mengelola kiriman aspirasi mahasiswa.</p>
+      </section>
+    </main>
+    <footer class="admin-footer"><span>© 2026 DPM KM UNNES</span><span>Transparansi · Representasi · Pelayanan</span></footer>
+  </body>
+</html>

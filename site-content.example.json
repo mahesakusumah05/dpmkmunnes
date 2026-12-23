@@ -1,0 +1,110 @@
+{
+  "homepage_content": {
+    "key": "main",
+    "content": {
+      "brandLogo": "images/unnes-logo.png",
+      "hero": {
+        "eyebrow": "DPM KM UNNES",
+        "link": "about.html",
+        "linkLabel": "Lihat Struktur",
+        "captionLabel": "Dokumen resmi",
+        "captionTitle": "UU KM UNNES Nomor 6 Tahun 2025 tentang Pemira"
+      },
+      "heroSlides": [
+        {
+          "title": "Suara Mahasiswa,\nArah Perubahan.",
+          "description": "DPM KM UNNES hadir untuk menyerap aspirasi, mengawal kebijakan, dan memperjuangkan kepentingan mahasiswa Universitas Negeri Semarang.",
+          "image": "images/tugu-unnes.jpg"
+        }
+      ],
+      "quotes": {
+        "sectionLabel": "",
+        "sectionTitle": "",
+        "sectionDescription": "",
+        "items": []
+      },
+      "youtube": {
+        "url": "",
+        "sectionLabel": "",
+        "sectionTitle": "",
+        "emptyLinkText": "",
+        "eyebrow": "",
+        "title": "",
+        "description": "",
+        "placeholderNote": ""
+      }
+    }
+  },
+  "legislation_content": {
+    "key": "main",
+    "content": {
+      "activeDocumentId": "uu-km-unnes-6-2025",
+      "bills": [
+        {
+          "id": "uu-km-unnes-6-2025",
+          "documentId": "uu-km-unnes-6-2025",
+          "label": "Undang-Undang Keluarga Mahasiswa UNNES",
+          "title": "Nomor 6 Tahun 2025 tentang Pemilihan Umum Raya",
+          "description": "Naskah resmi UU KM UNNES yang disediakan untuk dibaca dan diunduh.",
+          "status": "Naskah tersedia"
+        }
+      ],
+      "documents": [
+        {
+          "id": "uu-km-unnes-6-2025",
+          "badge": "NASKAH UNDANG-UNDANG",
+          "type": "UNDANG-UNDANG KELUARGA MAHASISWA",
+          "title": "PEMILIHAN UMUM RAYA KELUARGA MAHASISWA UNIVERSITAS NEGERI SEMARANG",
+          "number": "Nomor 6 Tahun 2025",
+          "subject": "PEMILIHAN UMUM RAYA KELUARGA MAHASISWA UNIVERSITAS NEGERI SEMARANG",
+          "note": "Baca naskah lengkap pada halaman ini atau unduh dokumen resmi.",
+          "downloadUrl": "UU%20No.%206%20Tahun%202025%20tentang%20PEMIRA%20KM%20UNNES.txt",
+          "previewUrl": "UU%20No.%206%20Tahun%202025%20tentang%20PEMIRA%20KM%20UNNES.txt",
+          "sections": [],
+          "chapters": []
+        }
+      ],
+      "history": [],
+      "processStages": []
+    }
+  },
+  "archives_content": {
+    "key": "main",
+    "content": {
+      "items": [
+        {
+          "id": "uu-km-unnes-6-2025",
+          "category": "laws",
+          "label": "Undang-Undang Keluarga Mahasiswa",
+          "title": "UU KM UNNES Nomor 6 Tahun 2025 tentang Pemira",
+          "description": "Undang-Undang Keluarga Mahasiswa Universitas Negeri Semarang tentang Pemilihan Umum Raya Keluarga Mahasiswa Universitas Negeri Semarang.",
+          "year": "2025",
+          "format": "TXT",
+          "file": "UU%20No.%206%20Tahun%202025%20tentang%20PEMIRA%20KM%20UNNES.txt"
+        }
+      ]
+    }
+  },
+  "activities_content": {
+    "key": "main",
+    "content": {
+      "budget": {
+        "title": "Transparansi anggaran",
+        "subtitle": "Dokumen resmi",
+        "notice": "Belum ada dokumen anggaran resmi pada data yang tersedia.",
+        "tableTitle": "Rincian anggaran",
+        "rows": []
+      },
+      "oversightNotice": "Belum ada laporan pengawasan resmi pada data yang tersedia.",
+      "oversight": [],
+      "galleryNotice": "Belum ada dokumentasi kegiatan resmi pada data yang tersedia.",
+      "gallery": []
+    }
+  },
+  "organization_content": {
+    "key": "main",
+    "content": {
+      "profiles": []
+    }
+  }
+}
