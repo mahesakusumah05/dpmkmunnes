@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" role="img" aria-label="Struktur organisasi tiga dimensi">
+  <defs>
+    <linearGradient id="orgBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#5872BE"/>
+      <stop offset=".55" stop-color="#263D84"/>
+      <stop offset="1" stop-color="#0B1D58"/>
+    </linearGradient>
+    <linearGradient id="orgGold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFF1A3"/>
+      <stop offset=".5" stop-color="#F5C451"/>
+      <stop offset="1" stop-color="#C68A28"/>
+    </linearGradient>
+    <filter id="orgShadow" x="-30%" y="-30%" width="170%" height="180%">
+      <feDropShadow dx="8" dy="10" stdDeviation="7" flood-color="#07143D" flood-opacity=".38"/>
+    </filter>
+  </defs>
+  <ellipse cx="130" cy="221" rx="91" ry="13" fill="#07143D" opacity=".16"/>
+  <g fill="none" stroke="#07143D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" filter="url(#orgShadow)">
+    <path d="M130 69v42M130 111H56M130 111h74M56 111v34M130 111v34M204 111v34" stroke="#DDE6FF"/>
+    <rect x="92" y="27" width="76" height="52" rx="16" fill="url(#orgGold)"/>
+    <circle cx="130" cy="53" r="10" fill="#FFF4BE" stroke="none"/>
+    <rect x="18" y="145" width="76" height="52" rx="16" fill="url(#orgBlue)"/>
+    <rect x="92" y="145" width="76" height="52" rx="16" fill="url(#orgBlue)"/>
+    <rect x="166" y="145" width="76" height="52" rx="16" fill="url(#orgBlue)"/>
+  </g>
+  <g fill="none" stroke="#BFCBEB" stroke-width="5" stroke-linecap="round">
+    <path d="M105 38h50M105 49h36"/>
+    <path d="M31 161h50M105 161h50M179 161h50"/>
+  </g>
+  <g fill="#F7CF73">
+    <circle cx="56" cy="171" r="7"/>
+    <circle cx="130" cy="171" r="7"/>
+    <circle cx="204" cy="171" r="7"/>
+  </g>
+  <path d="M40 81l7 14 15 2-11 10 3 15-14-7-13 7 3-15-11-10 15-2Z" fill="#F7CF73" stroke="#07143D" stroke-width="5"/>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" role="img" aria-label="Kalender kegiatan tiga dimensi">
+  <defs>
+    <linearGradient id="calPaper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFFDF5"/>
+      <stop offset=".72" stop-color="#DDE5F7"/>
+      <stop offset="1" stop-color="#AAB9DC"/>
+    </linearGradient>
+    <linearGradient id="calBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#5872BE"/>
+      <stop offset=".55" stop-color="#263D84"/>
+      <stop offset="1" stop-color="#0B1D58"/>
+    </linearGradient>
+    <linearGradient id="calGold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFF1A3"/>
+      <stop offset=".55" stop-color="#F5C451"/>
+      <stop offset="1" stop-color="#C68A28"/>
+    </linearGradient>
+    <filter id="calShadow" x="-30%" y="-30%" width="170%" height="180%">
+      <feDropShadow dx="8" dy="11" stdDeviation="8" flood-color="#07143D" flood-opacity=".38"/>
+    </filter>
+  </defs>
+  <ellipse cx="130" cy="225" rx="92" ry="14" fill="#07143D" opacity=".16"/>
+  <g filter="url(#calShadow)" stroke="#07143D" stroke-width="7" stroke-linejoin="round">
+    <rect x="38" y="70" width="184" height="150" rx="18" fill="url(#calPaper)"/>
+    <path d="M38 70h184v48H38Z" fill="url(#calGold)"/>
+    <path d="M83 43v58M177 43v58" fill="none" stroke="#07143D" stroke-width="13" stroke-linecap="round"/>
+  </g>
+  <g fill="#263D84" stroke="#07143D" stroke-width="5">
+    <rect x="58" y="137" width="32" height="28" rx="8"/>
+    <rect x="114" y="137" width="32" height="28" rx="8"/>
+    <rect x="170" y="137" width="32" height="28" rx="8"/>
+  </g>
+  <rect x="58" y="181" width="144" height="22" rx="11" fill="url(#calBlue)" stroke="#07143D" stroke-width="6"/>
+  <path d="M84 192l15 15 39-43" fill="none" stroke="#F7CF73" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M201 37l7 14 15 2-11 10 3 15-14-7-13 7 3-15-11-10 15-2Z" fill="#F7CF73" stroke="#07143D" stroke-width="5" stroke-linejoin="round"/>
+</svg>

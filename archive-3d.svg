@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" role="img" aria-label="Arsip dokumen tiga dimensi">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFFDF5"/>
+      <stop offset=".7" stop-color="#E6E8F2"/>
+      <stop offset="1" stop-color="#BBC5DF"/>
+    </linearGradient>
+    <linearGradient id="docBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#6B82C6"/>
+      <stop offset=".55" stop-color="#263D84"/>
+      <stop offset="1" stop-color="#0B1D58"/>
+    </linearGradient>
+    <filter id="docShadow" x="-30%" y="-30%" width="170%" height="180%">
+      <feDropShadow dx="8" dy="11" stdDeviation="8" flood-color="#07143D" flood-opacity=".36"/>
+    </filter>
+  </defs>
+  <ellipse cx="132" cy="224" rx="88" ry="13" fill="#07143D" opacity=".16"/>
+  <g filter="url(#docShadow)" stroke="#07143D" stroke-width="7" stroke-linejoin="round">
+    <path d="M45 78h86v132H45Z" fill="url(#docBlue)" opacity=".78"/>
+    <path d="M68 53h94v132H68Z" fill="url(#paper)"/>
+    <path d="M92 36h78l29 29v120H92Z" fill="url(#paper)"/>
+    <path d="M170 36v31h29" fill="#C7D2F0"/>
+  </g>
+  <g fill="none" stroke="#263D84" stroke-width="7" stroke-linecap="round">
+    <path d="M112 91h65M112 115h65M112 139h65M112 163h42"/>
+  </g>
+  <path d="M112 139h65" fill="none" stroke="#F7CF73" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#F7CF73" stroke="#07143D" stroke-width="5" stroke-linejoin="round">
+    <path d="M202 42l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2Z"/>
+  </g>
+  <circle cx="37" cy="48" r="8" fill="#DCE7FF" stroke="#07143D" stroke-width="4"/>
+</svg>

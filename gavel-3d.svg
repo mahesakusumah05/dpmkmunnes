@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" role="img" aria-label="Palu sidang tiga dimensi">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFF2A6"/>
+      <stop offset=".42" stop-color="#F5C451"/>
+      <stop offset="1" stop-color="#C88A25"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#334E9B"/>
+      <stop offset=".55" stop-color="#172D78"/>
+      <stop offset="1" stop-color="#091846"/>
+    </linearGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFFDF5"/>
+      <stop offset="1" stop-color="#E5DBB9"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="7" dy="12" stdDeviation="8" flood-color="#07143D" flood-opacity=".42"/>
+    </filter>
+  </defs>
+  <ellipse cx="136" cy="225" rx="82" ry="14" fill="#07143D" opacity=".16"/>
+  <g filter="url(#shadow)" stroke="#07143D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M61 207c24-20 53-29 84-26 31 2 58 13 78 31H48Z" fill="url(#cream)"/>
+    <path d="M82 207h119l-12 17H70Z" fill="url(#blue)"/>
+    <path d="M107 211h83" fill="none" stroke="#F7CF73" stroke-width="5"/>
+    <g transform="rotate(-29 129 122)">
+      <rect x="107" y="120" width="44" height="94" rx="22" fill="url(#blue)"/>
+      <rect x="119" y="126" width="10" height="78" rx="5" fill="#6278B5" stroke="none" opacity=".75"/>
+      <rect x="50" y="69" width="158" height="74" rx="37" fill="url(#gold)"/>
+      <rect x="66" y="82" width="126" height="48" rx="24" fill="#FFD977" stroke="none"/>
+      <path d="M78 83c31-12 68-10 96 5" fill="none" stroke="#FFF8D7" stroke-width="8" opacity=".75"/>
+      <path d="M52 115c34 28 104 32 154 5" fill="none" stroke="#B77B22" stroke-width="8" opacity=".55"/>
+    </g>
+  </g>
+  <g fill="#F7CF73" stroke="#07143D" stroke-width="5" stroke-linejoin="round">
+    <path d="M197 45l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2Z"/>
+    <path d="M43 92l5 10 11 2-8 7 2 11-10-6-10 6 2-11-8-7 11-2Z"/>
+  </g>
+  <circle cx="219" cy="111" r="7" fill="#DCE7FF" stroke="#07143D" stroke-width="4"/>
+  <path d="M31 58c-12 13-16 27-13 43M24 43c-18 20-21 44-9 69" fill="none" stroke="#F7CF73" stroke-width="7" stroke-linecap="round"/>
+</svg>
