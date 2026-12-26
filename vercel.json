@@ -3,12 +3,6 @@
   "buildCommand": "npm run build:netlify",
   "outputDirectory": "dist",
   "installCommand": "npm install",
-  "functions": {
-    "api/index.js": {
-      "runtime": "nodejs22.x",
-      "maxDuration": 30
-    }
-  },
   "rewrites": [
     {
       "source": "/api/(.*)",
