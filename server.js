@@ -6,7 +6,6 @@ const express = require("express");
 const rateLimit = require("express-rate-limit");
 const helmet = require("helmet");
 const mongoose = require("mongoose");
-const { hashPassword, verifyPassword } = require("./admin-auth");
 const { connectToDatabase } = require("./database");
 
 const app = express();
